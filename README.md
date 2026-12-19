@@ -11,11 +11,10 @@ depth images.
 ## Install
 
 ```bash
-pip install git+https://github.com/verax-antiquity/vld2-reader
+pip install vld2-reader
 ```
 
-`pip install "vld2-reader[images] @ git+https://github.com/verax-antiquity/vld2-reader"` adds Pillow
-for the depth images.
+`pip install "vld2-reader[images]"` adds Pillow for the depth images.
 
 ## Use
 
